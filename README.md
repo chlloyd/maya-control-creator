@@ -1,3 +1,5 @@
+
+
 # maya-control-creator
 A control creator for rigging in Autodesk Maya. 
 
@@ -14,7 +16,7 @@ controlCreator.buildUI()
 - [x] Create more 2D control shapes
 - [x] Create more 3D control shapes
 - [x] Set UI width wider (width+20)
-- [x] Set height value to 850
+- [ ] Set height value to 850
 - [x] Control Parent to joint button
 - [ ] Create Attributes doesn't work with custom control name
 - [ ] Show attribute button should unlock control
